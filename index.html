@@ -552,7 +552,7 @@ const WIN_DELAY_MS = 10000;     // ms before sending Telegram event after win an
     // 5. Telegram callback
     setTimeout(() => {
       try { Telegram.WebApp.sendData(JSON.stringify({ status: 'success' })); } catch (_) {}
-      setTimeout(() => { try { Telegram.WebApp.close(); } catch (_) {} }, 800);
+      setTimeout(() => { try { Telegram.WebApp.close(); } catch (_) {} }, 10000);
     }, WIN_DELAY_MS);
   }
 
